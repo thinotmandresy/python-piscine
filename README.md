@@ -15,4 +15,7 @@ uv venv
 
 # activate the virtual environment
 source .venv/bin/activate
+
+# install all prod/dev depedency
+uv sync
 ```
