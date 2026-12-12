@@ -1,3 +1,5 @@
+#!/usr/bin/env python
+
 import sys
 
 WIDTH = 30
@@ -36,7 +38,7 @@ def print_status(data):
 
 
 def main():
-    if (len(sys.argv) < 2):
+    if len(sys.argv) < 2:
         print("PYTHON PISCINE")
         print_usage()
         return
