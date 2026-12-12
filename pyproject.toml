@@ -9,4 +9,5 @@ dependencies = []
 [dependency-groups]
 dev = [
     "flake8>=7.5.0",
+    "ruff>=0.17.7",
 ]
